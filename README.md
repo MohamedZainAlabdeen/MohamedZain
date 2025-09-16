@@ -1,39 +1,29 @@
-![mohamed](https://github.com/user-attachments/assets/bd64a741-d416-48c5-aebd-81709015a4f6)
+![Banner](https://raw.githubusercontent.com/MohamedZainAlabdeen/MohamedZain/main/assets/images/banner.png)
+
+## About Me
+
+Hi! I'm Mohamed Zain, a passionate Frontend Developer dedicated to building modern, responsive, and user-friendly web applications.  
+I specialize in **React**, **Next.js**, and other modern web technologies, focusing on writing clean, maintainable code that delivers seamless user experiences.  
+
+I have a strong interest in **UI/UX design**, ensuring that the interfaces I create are not only functional but also visually appealing and intuitive for users.  
+I enjoy exploring new frameworks, tools, and libraries that can enhance web development workflows and improve performance.  
+
+Apart from coding, I actively contribute to **open-source projects**, collaborate with other developers, and continuously learn best practices to grow as a professional.  
+I am always eager to take on challenging projects, solve complex problems, and transform ideas into real, impactful web solutions.  
+
+In my free time, I enjoy following the latest tech trends, experimenting with new designs, and sharing knowledge with the developer community.
 
 # 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,ts,git,github,tailwind,materialui,sass,react,next,redux" />
+  </a>
+</p>
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=61551887887799&mibextid=LQQJ4d) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohamedzain-dev?trk=contact-info) 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!---
-- 👋 Hi, I’m @MohamedZainAlabdeen
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mohamed Zain&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Mohamed Zain&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed Zain&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
-[![](https://visitcount.itsvg.in/api?id=Mohamed Zain&icon=0&color=0)](https://visitcount.itsvg.in)
---->
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!---
-MohamedZainAlabdeen/MohamedZainAlabdeen is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/MohamedZainAlabdeen)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/MohamedZainAlabdeen/)
+[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/MohamedZainAlabdeen)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/mohamedzain.dev/)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/MohamedZainAlabdeen)
